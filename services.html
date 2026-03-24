@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Mark's Air | Air Conditioning, Heating & Refrigeration Melbourne</title>
+  <meta name="description" content="Full range of HVAC services: air conditioning installation, heating systems, commercial refrigeration, ventilation, repairs & maintenance. Award-winning service in Melbourne's north.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1E40AF',
+            'primary-light': '#3B82F6',
+            secondary: '#059669',
+            'secondary-light': '#10B981',
+            accent: '#0EA5E9',
+            warm: '#F59E0B',
+            'warm-light': '#FBBF24',
+            'bg-main': '#F8FAFC',
+            'bg-alt': '#F0F9FF',
+            surface: '#FFFFFF',
+            'text-main': '#0F172A',
+            'text-light': '#64748B',
+          },
+          fontFamily: {
+            heading: ['Inter', 'system-ui', 'sans-serif'],
+            body: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, sans-serif; color: #0F172A; background-color: #F8FAFC; }
+    .fade-up { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="bg-primary text-white text-center py-2.5 text-sm font-semibold fixed top-0 w-full z-50">
+    <div class="max-w-7xl mx-auto px-4 flex items-center justify-center gap-3 flex-wrap">
+      <span class="inline-flex items-center gap-1.5">
+        <i data-lucide="trophy" class="w-4 h-4"></i>
+        Award-Winning HVAC &bull; VIC Licensed D10881
+      </span>
+      <span class="hidden sm:inline">|</span>
+      <a href="tel:0478073839" class="underline font-bold hover:text-white/90">Call 0478 073 839</a>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="bg-white/95 backdrop-blur-sm shadow-sm fixed top-[42px] w-full z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="/" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 bg-primary rounded-xl flex items-center justify-center group-hover:bg-primary-light transition-colors">
+            <i data-lucide="wind" class="w-6 h-6 text-white"></i>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-xl font-extrabold text-primary leading-tight">Mark's <span class="text-secondary">Air</span></span>
+            <span class="text-[10px] font-medium text-text-light tracking-wider uppercase leading-tight">Heating &bull; Cooling &bull; Refrigeration</span>
+          </div>
+        </a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="/" class="text-text-main font-medium hover:text-primary transition-colors">Home</a>
+          <a href="/services.html" class="text-primary font-medium">Services</a>
+          <a href="/contact.html" class="text-text-main font-medium hover:text-primary transition-colors">Contact</a>
+        </div>
+        <div class="hidden md:flex items-center gap-4">
+          <a href="tel:0478073839" class="flex items-center gap-2 text-primary font-semibold">
+            <i data-lucide="phone" class="w-5 h-5"></i>
+            0478 073 839
+          </a>
+          <a href="/contact.html" class="bg-secondary hover:bg-secondary-light text-white px-5 py-2.5 rounded-lg font-semibold transition-colors">Free Quote</a>
+        </div>
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-gray-100" aria-label="Toggle menu">
+          <i data-lucide="menu" class="w-6 h-6 text-text-main"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+      <div class="px-4 py-4 space-y-3">
+        <a href="/" class="block py-2 text-text-main font-medium hover:text-primary">Home</a>
+        <a href="/services.html" class="block py-2 text-primary font-medium">Services</a>
+        <a href="/contact.html" class="block py-2 text-text-main font-medium hover:text-primary">Contact</a>
+        <a href="tel:0478073839" class="block bg-secondary text-white text-center py-3 rounded-lg font-semibold mt-3">Call 0478 073 839</a>
+      </div>
+    </div>
+  </nav>
+
+  <main style="padding-top: calc(42px + 80px);">
+
+    <!-- Page Header -->
+    <section class="py-16 md:py-20 bg-primary text-white text-center">
+      <div class="max-w-4xl mx-auto px-4">
+        <h1 class="text-4xl sm:text-5xl font-extrabold mb-4">Our Services</h1>
+        <p class="text-white/80 text-lg max-w-2xl mx-auto">From split system installations to commercial refrigeration — we deliver award-winning quality on every job.</p>
+      </div>
+    </section>
+
+    <!-- Service 1: Air Conditioning -->
+    <section class="py-16 md:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center fade-up">
+          <div>
+            <div class="inline-flex items-center gap-2 bg-accent/10 text-accent px-4 py-2 rounded-full text-sm font-semibold mb-4">
+              <i data-lucide="snowflake" class="w-4 h-4"></i>
+              Cooling Solutions
+            </div>
+            <h2 class="text-3xl font-bold text-text-main mb-4">Air Conditioning</h2>
+            <p class="text-text-light leading-relaxed mb-6">Expert installation, repair, and servicing of all air conditioning systems. Whether it's a single split system for your bedroom or a full ducted solution for your entire home, we deliver quality results.</p>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Split system installation &amp; repairs (all brands)</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Ducted air conditioning systems</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Reverse cycle heating &amp; cooling</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">AC cleaning &amp; sanitisation</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Energy-efficient upgrades &amp; replacements</span></li>
+            </ul>
+            <a href="/contact.html" class="bg-secondary hover:bg-secondary-light text-white px-6 py-3 rounded-lg font-semibold transition-colors inline-flex items-center gap-2">
+              Get a Quote <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-lg">
+            <img src="../image/https___mediacache.homeimprovementpages.com.au_creative_galleries_2390001_2395000_2393278_original_images_2922030.webp" alt="Air conditioning testing and diagnostics by Mark's Air" class="w-full h-80 object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service 2: Heating -->
+    <section class="py-16 md:py-20 bg-bg-alt">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center fade-up">
+          <div class="order-2 lg:order-1 rounded-2xl overflow-hidden shadow-lg">
+            <img src="../image/https___mediacache.homeimprovementpages.com.au_creative_galleries_2390001_2395000_2393278_original_images_2922028.webp" alt="Heating system components by Mark's Air" class="w-full h-80 object-cover">
+          </div>
+          <div class="order-1 lg:order-2">
+            <div class="inline-flex items-center gap-2 bg-warm/10 text-warm px-4 py-2 rounded-full text-sm font-semibold mb-4">
+              <i data-lucide="flame" class="w-4 h-4"></i>
+              Heating Solutions
+            </div>
+            <h2 class="text-3xl font-bold text-text-main mb-4">Heating Systems</h2>
+            <p class="text-text-light leading-relaxed mb-6">Keep warm through Melbourne winters with professionally installed and maintained heating systems. We work with all major brands and system types to find the right solution for your space.</p>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Ducted gas heating installation &amp; repairs</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Reverse cycle heat pumps</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Hydronic heating systems</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Pre-winter system health checks</span></li>
+            </ul>
+            <a href="/contact.html" class="bg-secondary hover:bg-secondary-light text-white px-6 py-3 rounded-lg font-semibold transition-colors inline-flex items-center gap-2">
+              Get a Quote <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service 3: Commercial Refrigeration -->
+    <section class="py-16 md:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center fade-up">
+          <div>
+            <div class="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-semibold mb-4">
+              <i data-lucide="refrigerator" class="w-4 h-4"></i>
+              Commercial Solutions
+            </div>
+            <h2 class="text-3xl font-bold text-text-main mb-4">Commercial Refrigeration</h2>
+            <p class="text-text-light leading-relaxed mb-6">Specialist commercial refrigeration services for restaurants, cafes, supermarkets, and businesses. We understand that a breakdown means lost stock and lost revenue — that's why we respond fast.</p>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Coolroom repairs &amp; maintenance</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Display fridge &amp; freezer servicing</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Ice machine repairs</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Preventative maintenance programs</span></li>
+            </ul>
+            <a href="/contact.html" class="bg-secondary hover:bg-secondary-light text-white px-6 py-3 rounded-lg font-semibold transition-colors inline-flex items-center gap-2">
+              Get a Quote <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-lg">
+            <img src="../image/https___mediacache.homeimprovementpages.com.au_creative_galleries_2390001_2395000_2393278_original_images_2922027.webp" alt="Commercial refrigeration piping by Mark's Air" class="w-full h-80 object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service 4: Ventilation -->
+    <section class="py-16 md:py-20 bg-bg-alt">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center fade-up">
+          <div class="order-2 lg:order-1 rounded-2xl overflow-hidden shadow-lg">
+            <img src="../image/https___mediacache.homeimprovementpages.com.au_creative_galleries_2390001_2395000_2393278_original_images_2922026.webp" alt="Duct installation by Mark's Air" class="w-full h-80 object-cover">
+          </div>
+          <div class="order-1 lg:order-2">
+            <div class="inline-flex items-center gap-2 bg-secondary/10 text-secondary px-4 py-2 rounded-full text-sm font-semibold mb-4">
+              <i data-lucide="wind" class="w-4 h-4"></i>
+              Ventilation Solutions
+            </div>
+            <h2 class="text-3xl font-bold text-text-main mb-4">Ventilation Systems</h2>
+            <p class="text-text-light leading-relaxed mb-6">Proper ventilation is essential for healthy indoor air and preventing moisture damage. We design and install ventilation solutions for homes and commercial spaces.</p>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Sub-floor ventilation systems</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Mechanical ventilation</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Roof ventilation &amp; whirlybirds</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Duct installation &amp; replacement</span></li>
+            </ul>
+            <a href="/contact.html" class="bg-secondary hover:bg-secondary-light text-white px-6 py-3 rounded-lg font-semibold transition-colors inline-flex items-center gap-2">
+              Get a Quote <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service 5: Repairs & Maintenance -->
+    <section class="py-16 md:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center fade-up">
+          <div>
+            <div class="inline-flex items-center gap-2 bg-warm/10 text-warm px-4 py-2 rounded-full text-sm font-semibold mb-4">
+              <i data-lucide="wrench" class="w-4 h-4"></i>
+              Repairs &amp; Maintenance
+            </div>
+            <h2 class="text-3xl font-bold text-text-main mb-4">Repairs &amp; Maintenance</h2>
+            <p class="text-text-light leading-relaxed mb-6">Fast, reliable repairs when you need them most. We service all major brands and system types. Regular maintenance keeps your system running efficiently and extends its lifespan.</p>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Same-day emergency repairs (subject to availability)</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">All brands &amp; models serviced</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Seasonal tune-ups (pre-summer &amp; pre-winter)</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Gas leak detection &amp; repair</span></li>
+              <li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-secondary mt-0.5 shrink-0"></i><span class="text-text-light">Water heater servicing</span></li>
+            </ul>
+            <a href="/contact.html" class="bg-secondary hover:bg-secondary-light text-white px-6 py-3 rounded-lg font-semibold transition-colors inline-flex items-center gap-2">
+              Get a Quote <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-lg">
+            <img src="../image/https___mediacache.homeimprovementpages.com.au_creative_galleries_2390001_2395000_2393278_original_images_2922029.webp" alt="HVAC diagnostics and pressure testing" class="w-full h-80 object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Guide -->
+    <section class="py-16 md:py-20 bg-bg-alt">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 fade-up">
+          <h2 class="text-3xl sm:text-4xl font-bold text-text-main mb-4">Pricing Guide</h2>
+          <p class="text-text-light text-lg">Transparent pricing — no hidden fees, no surprises</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-sm overflow-hidden fade-up">
+          <table class="w-full">
+            <thead>
+              <tr class="bg-primary text-white">
+                <th class="text-left px-6 py-4 font-semibold">Service</th>
+                <th class="text-right px-6 py-4 font-semibold">From</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-100">
+              <tr class="hover:bg-bg-main transition-colors">
+                <td class="px-6 py-4 text-text-main font-medium">Split System Installation</td>
+                <td class="px-6 py-4 text-right text-text-main font-semibold">$1,800+</td>
+              </tr>
+              <tr class="hover:bg-bg-main transition-colors">
+                <td class="px-6 py-4 text-text-main font-medium">Ducted System Installation</td>
+                <td class="px-6 py-4 text-right text-text-main font-semibold">$6,500+</td>
+              </tr>
+              <tr class="hover:bg-bg-main transition-colors">
+                <td class="px-6 py-4 text-text-main font-medium">AC Service / Tune-Up</td>
+                <td class="px-6 py-4 text-right text-text-main font-semibold">$150+</td>
+              </tr>
+              <tr class="hover:bg-bg-main transition-colors">
+                <td class="px-6 py-4 text-text-main font-medium">General Repairs</td>
+                <td class="px-6 py-4 text-right text-text-main font-semibold">$150/hr</td>
+              </tr>
+              <tr class="hover:bg-bg-main transition-colors">
+                <td class="px-6 py-4 text-text-main font-medium">Commercial Refrigeration Repair</td>
+                <td class="px-6 py-4 text-right text-text-main font-semibold">$150/hr</td>
+              </tr>
+              <tr class="hover:bg-bg-main transition-colors">
+                <td class="px-6 py-4 text-text-main font-medium">Ventilation System Install</td>
+                <td class="px-6 py-4 text-right text-text-main font-semibold">Quote</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="px-6 py-4 bg-bg-main text-sm text-text-light">
+            All prices exclude GST. Final pricing depends on system type, size, and site conditions. Contact us for a free, no-obligation quote.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-16 bg-primary text-white">
+      <div class="max-w-4xl mx-auto px-4 text-center fade-up">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-4">Need a Quote?</h2>
+        <p class="text-white/80 text-lg mb-8">Contact Melbourne's award-winning HVAC specialist for a free, no-obligation quote</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="tel:0478073839" class="bg-secondary hover:bg-secondary-light text-white px-8 py-4 rounded-lg font-bold text-lg transition-colors inline-flex items-center justify-center gap-2">
+            <i data-lucide="phone-call" class="w-5 h-5"></i>
+            Call 0478 073 839
+          </a>
+          <a href="/contact.html" class="bg-white/15 hover:bg-white/25 border border-white/30 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors inline-flex items-center justify-center gap-2">
+            Request a Quote
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#0F172A] text-[#CBD5E1] pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <div>
+          <a href="/" class="flex items-center gap-2 mb-4">
+            <div class="w-9 h-9 bg-primary rounded-lg flex items-center justify-center">
+              <i data-lucide="wind" class="w-5 h-5 text-white"></i>
+            </div>
+            <span class="text-lg font-bold text-white">Mark's <span class="text-secondary">Air</span></span>
+          </a>
+          <p class="text-sm leading-relaxed">Award-winning air conditioning and refrigeration specialist serving Melbourne's northern suburbs.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="/" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="/services.html" class="hover:text-white transition-colors">Services</a></li>
+            <li><a href="/contact.html" class="hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Services</h4>
+          <ul class="space-y-2 text-sm">
+            <li>Air Conditioning</li>
+            <li>Heating Systems</li>
+            <li>Commercial Refrigeration</li>
+            <li>Ventilation</li>
+            <li>Repairs & Maintenance</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Contact</h4>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-center gap-2">
+              <i data-lucide="phone" class="w-4 h-4 text-secondary"></i>
+              <a href="tel:0478073839" class="hover:text-white transition-colors">0478 073 839</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4 text-secondary"></i>
+              <a href="mailto:markmifsud@iprimus.com.au" class="hover:text-white transition-colors">markmifsud@iprimus.com.au</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="map-pin" class="w-4 h-4 text-secondary"></i>
+              Attwood, VIC 3049
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-[#64748B]">
+        <p>&copy; 2026 Mark's Air. All rights reserved.</p>
+        <p>VIC Licensed D10881 &bull; ABN 54 023 956 811</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
