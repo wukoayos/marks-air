@@ -81,7 +81,7 @@
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-primary text-white px-4 py-2 rounded z-50">Skip to content</a>
 
   <!-- Top Bar -->
-  <div class="bg-primary text-white text-center py-2.5 text-sm font-semibold fixed top-0 w-full z-50">
+  <div id="top-bar" class="bg-primary text-white text-center py-2.5 text-sm font-semibold fixed top-0 w-full z-50">
     <div class="max-w-7xl mx-auto px-4 flex items-center justify-center gap-3 flex-wrap">
       <span class="inline-flex items-center gap-1.5">
         <i data-lucide="trophy" class="w-4 h-4"></i>
@@ -93,7 +93,7 @@
   </div>
 
   <!-- Navigation -->
-  <nav class="bg-white/95 backdrop-blur-sm shadow-sm fixed top-[42px] w-full z-40 transition-all duration-300">
+  <nav id="main-nav" class="bg-white/95 backdrop-blur-sm shadow-sm fixed w-full z-40 transition-all duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
         <a href="/" class="flex items-center gap-3 group">
@@ -143,7 +143,7 @@
   <main id="main">
 
     <!-- Hero -->
-    <section class="relative min-h-[85vh] flex items-center justify-center text-white" style="padding-top: calc(42px + 80px);">
+    <section id="hero" class="relative min-h-[85vh] flex items-center justify-center text-white">
       <div class="absolute inset-0 z-0">
         <img src="/image/https___mediacache.homeimprovementpages.com.au_creative_galleries_2390001_2395000_2393278_original_images_2922027.webp" alt="Commercial HVAC piping by Mark's Air" class="w-full h-full object-cover">
         <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/40 to-primary/30"></div>
@@ -521,6 +521,18 @@
       entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
     }, { threshold: 0.1 });
     document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    function adjustNav() {
+      const bar = document.getElementById('top-bar');
+      const nav = document.getElementById('main-nav');
+      const hero = document.getElementById('hero');
+      if (bar && nav) {
+        const h = bar.offsetHeight;
+        nav.style.top = h + 'px';
+        if (hero) hero.style.paddingTop = (h + 80) + 'px';
+      }
+    }
+    adjustNav();
+    window.addEventListener('resize', adjustNav);
   </script>
 </body>
 </html>
